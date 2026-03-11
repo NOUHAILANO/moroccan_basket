@@ -24,7 +24,7 @@
             </div>
         </div>
 
-        <a href="{{ route('home') }}" class="inline-block bg-black text-white px-10 py-4 uppercase text-xs tracking-[0.3em] hover:bg-emerald-900 transition">
+        <a href="{{ route('products.index') }}" class="inline-block bg-black text-white px-10 py-4 uppercase text-xs tracking-[0.3em] hover:bg-emerald-900 transition">
             Retour à la boutique
         </a>
     </div>
